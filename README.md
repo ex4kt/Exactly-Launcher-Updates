@@ -18,4 +18,4 @@ Der Installer ist nicht signiert. Windows SmartScreen kann deshalb warnen: „We
 ## Quellcode
 Der Quellcode ist nicht öffentlich. Exactly Launcher ist kein Open-Source-Projekt. Dieses Repository enthält nur die Installer und Update-Dateien; eine Lizenz für den Quellcode gibt es nicht.
 
-Website: [ex4kt.github.io](https://ex4kt.github.io/) · Fehler melden: [ex4kt/Exactly-Launcher](https://github.com/ex4kt/Exactly-Launcher/issues)
+Website: [ex4kt.github.io](https://ex4kt.github.io/) · Kontakt: ex4ktbusiness23@gmail.com
